@@ -466,5 +466,5 @@ msgstr "minado"
 msgid "mined on:"
 msgstr "minado el:"
 
-#~ msgid "Waiting for blocks"
-#~ msgstr "Esperando bloques"
+msgid "Waiting for blocks"
+msgstr "Esperando bloques"
